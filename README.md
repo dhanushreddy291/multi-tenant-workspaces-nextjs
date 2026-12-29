@@ -49,9 +49,14 @@ Before you start, you'll need:
 
 ### Initial setup
 
-Install the dependencies from this directory:
+Clone this repository and install the dependencies.
 
 ```bash
+# Clone the repository
+git clone https://github.com/dhanushreddy291/multi-tenant-workspaces-nextjs.git
+cd multi-tenant-workspaces-nextjs
+
+# Install dependencies
 npm install
 ```
 
